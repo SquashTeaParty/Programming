@@ -14,7 +14,7 @@
 
 **Компиляция:**
 
-    cmake -S . -B build -G NinjaW
+    cmake -S . -B build
     ninja -C build
   
 **Запуск:**
