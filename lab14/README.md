@@ -23,4 +23,6 @@
 
 **Результат программы:**
 
-...
+<img width="422" height="66" alt="Screenshot From 2026-12-04 18-21-43" src="https://github.com/user-attachments/assets/a102f7c2-e251-46aa-86fa-83a7fd66f807" />
+<img width="422" height="66" alt="Screenshot From 2026-12-04 18-22-07" src="https://github.com/user-attachments/assets/3a2b5b5f-aaaf-4338-9307-b9066bb07eee" />
+
