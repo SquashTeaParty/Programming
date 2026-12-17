@@ -21,4 +21,5 @@
 
 **Результат программы:**
 
-...
+<img width="382" height="700" alt="image" src="https://github.com/user-attachments/assets/47cf3fbb-9330-49da-acff-a10ed4d97b4f" />
+<img width="382" height="700" alt="image" src="https://github.com/user-attachments/assets/4e597ed0-f09d-4a72-b792-7a7c1aa3a29a" />
